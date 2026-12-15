@@ -34,7 +34,7 @@
 		</data>
 		<key>Headers/SORIManager.h</key>
 		<data>
-		JyOFwcZ8RxPnbHKZCcV174yLA6Q=
+		9Q1M3PhQw2McJPK8QoTi/TaJf5Y=
 		</data>
 		<key>Headers/SORINotification.h</key>
 		<data>
@@ -46,15 +46,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		dH1Cp0eV3IVM3IyHD3H6MBPwtm4=
+		ZE1TjX/wP1igU2uX7xSqPAW/I00=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
 		/miWmbw6qIWF3FlnPN8QK/NX88Q=
 		</data>
-		<key>model.pack</key>
+		<key>model.pg16</key>
 		<data>
-		XeOGhyyAW3rWZrYiUjsakmHiRKE=
+		SjlTp7DPbobRtbmhZejvsa4ldfM=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -112,7 +112,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BPz/HAWopf6tXCnkYi/9ApiufL414O8CaGSirN6UjzE=
+			GKYohuv717o1hmIzwewDfA4gOynIVgly0TQkUgukPTM=
 			</data>
 		</dict>
 		<key>Headers/SORINotification.h</key>
@@ -136,11 +136,11 @@
 			25FKI6MFPU5EuHkuNBNCxlI3sk+7EOg7R3hcRngffYM=
 			</data>
 		</dict>
-		<key>model.pack</key>
+		<key>model.pg16</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iaPgsoImE357ilPWseOWxfLajvMEy/mDDqL258ZvLrs=
+			2hucA80jgCM9yoPK7uxFSecKFDbYq2UB7o377uXkseg=
 			</data>
 		</dict>
 	</dict>

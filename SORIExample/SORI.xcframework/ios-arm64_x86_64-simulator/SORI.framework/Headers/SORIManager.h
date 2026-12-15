@@ -358,7 +358,7 @@ typedef NS_ENUM(NSInteger, SORIRecognitionMode) {
 ///
 /// Returns NO with SORIErrorCodeInvalidConfiguration, changing nothing, when the pair is invalid: options with the
 /// on-device mode, on-device with periodic server recognition without a positive interval, a positive interval
-/// below 3250, a burst outside `3250 <= burst < interval`, a delay outside 0...60000, or either server mode while
+/// below 3250, a burst outside `3250 <= burst < interval`, a delay outside 0...60000, or server-only mode while
 /// `audiomarker` is YES. See `SORIServerRecognitionOptions`.
 ///
 /// The configuration is applied by the next `startWithRepeat:...` call, never immediately: a running session keeps
