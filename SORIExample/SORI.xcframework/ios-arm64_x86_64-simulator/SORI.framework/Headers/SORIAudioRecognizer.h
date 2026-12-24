@@ -59,6 +59,13 @@ NS_SWIFT_NAME(SORIAudioRecognizer.Configuration)
 @property(nonatomic, copy, nullable) SORIManagerRawBufferHandler rawBufferHandler;
 @property(nonatomic, copy, nullable) SORIManagerMatchIntervalHandler matchIntervalHandler;
 @property(nonatomic, copy, nullable) NSString *baseModelPath;
+/// Whether a start waits until the latest AudioPack is downloaded and loaded, as in 5.4.1 and earlier.
+/// Default NO: when the installed pack is verified and belongs to this application and endpoint, recognition starts with
+/// it as soon as authentication succeeds, and a newer pack is installed while recognition runs. `running` and `prepared`
+/// then do not mean that the latest pack is in use. Set YES when a start must not recognize with the previous pack, for
+/// example right after a material was uploaded. Read when a preparation begins; a running session is not changed.
+/// Without a usable installed pack (a first launch, for example) the start waits in either case.
+@property(nonatomic, assign) BOOL waitForLatestAudioPack;
 @property(nonatomic, strong, nullable) NSDate *nextUpdateDate;
 
 - (instancetype)init;
@@ -119,6 +126,9 @@ NS_SWIFT_NAME(SORIAudioRecognizer.Configuration)
 /// Optional explicit model/audio-pack path for compatibility.
 /// Normal integrations should leave this unset and use the framework-bundled model.
 @property(nonatomic, strong, nullable) NSString *baseModelPath;
+/// Whether a start waits for the latest AudioPack. Default NO. See
+/// `SORIAudioRecognizerConfiguration.waitForLatestAudioPack`.
+@property(nonatomic, assign) BOOL waitForLatestAudioPack;
 @property(nonatomic, strong, nullable) NSDate *nextUpdateDate;
 
 + (SORIAudioRecognizer *)sharedRecognizer NS_SWIFT_NAME(shared());

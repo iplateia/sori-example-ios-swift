@@ -5,10 +5,15 @@ You can use this example to build your own audio recognition service from scratc
 
 ## SDK dependency
 
-This example vendors SORI iOS SDK 5.4.1 from the public
-[`SORI-5.4.1.xcframework.zip`](https://maven.iplateia.com/ios/sorisdk/v5.4.1/SORI-5.4.1.xcframework.zip)
+This example vendors SORI iOS SDK 5.4.3 from the public
+[`SORI-5.4.3.xcframework.zip`](https://maven.iplateia.com/ios/sorisdk/v5.4.3/SORI-5.4.3.xcframework.zip)
 archive. Its SHA-256 checksum is
-`97ada735fe383530afa63fef133419360b52992419791f2946aab25535543e10`.
+`b07d7f754e6f42b6da9b8e395ed2d7691833193d975457ff419b5d51f1449060`.
+
+The **Stop** button stays available while recognition starts or recovers.
+With SDK 5.4.3, capture can resume in the same session when the app returns
+to the foreground even if iOS skipped the interruption end notification.
+If recognition remains paused after a call, tap **Stop**, then **Start**.
 
 ## How to build
 
